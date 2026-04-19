@@ -50,14 +50,16 @@
                                 @guest
                                     <a
                                         href="{{ route('login') }}"
-                                        class=" text-xl rounded-md py-2 text-gray-200 ring-1 ring-transparent transition hover:text-white  focus:outline-none focus-visible:ring-[#FF2D20] dark:text-gray-200 dark:hover:text-white"
+                                        class=" px-6 py-2 text-sm font-semibold text-white bg-transparent border border-white rounded-lg 
+                                                hover:bg-white hover:text-black transition duration-300"
                                     >
                                         Log in
                                     </a>
                                     @if (Route::has('register'))
                                         <a
                                             href="{{ route('register') }}"
-                                            class="text-xl rounded-md py-2 text-gray-200 ring-1 ring-transparent transition hover:text-white  focus:outline-none focus-visible:ring-[#FF2D20] dark:text-gray-200 dark:hover:text-white"
+                                            class="px-6 py-2 text-sm font-semibold text-white bg-red-500 rounded-lg 
+                                                    hover:bg-red-600 transition duration-300 shadow-md"
                                         >
                                             Register
                                         </a>
